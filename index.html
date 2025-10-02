@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mon site web trop stylé</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    <div class="accueil">
+        <br><br><br><br><br>
+        <div class="ma-photo"></div>
+        <br>
+        <h1>BEGUEDOU credo</h1>
+        <p class="sous-titre">Développeur web junior</p>
+        <br><br><br>
+    </div>
+
+
+    <div class="apropos">
+        <center>
+            <h2>Qui suis-je ?</h2>
+        </center>
+        <br>
+        <div class="boite-apropos">
+            <p>
+                Salut ! Moi c'est credo et j'adore coder des sites web. J'ai appris HTML, CSS et un peu de JavaScript tout seul sur internet. 
+                J'aime bien faire des trucs avec des effets cools et des couleurs qui brillent. Mon but c'est de devenir développeur pro un jour !
+                Je code depuis 1ans maintenant et j'apprends de nouvelles choses tous les jours.
+                entre autres j'aime la cybersecurite et etudier les histoires d'intrusion qui on changer la perception de l'informatique
+            </p>
+        </div>
+    </div>
+
+    <div class="projets">
+        <center>
+            <h2>Mes projets</h2>
+        </center>
+        <br><br>
+        
+        <div class="grille-projets">
+            <div class="carte-projet">
+                <h3> site wordpress</h3>
+                <p>C'était mon tout premier projet et je suis fier de l'avoir fait !</p>
+                <br>
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+            </div>
+
+            <div class="carte-projet">
+                <h3>Calculatrice</h3>
+                <p>Une calculatrice en python que j'ai codé en suivant un tuto YouTube. Elle marche super bien !</p>
+                <br>
+                <span class="tag">JavaScript</span>
+                <span class="tag">HTML</span>
+            </div>
+
+            <div class="carte-projet">
+                <h3>Site de vente d'armes</h3>
+                <p>Un site fictif pour vendre des armes c'etait mon premier projet que j'ai fait avec html et css.</p>
+                <br>
+                <span class="tag">CSS</span>
+                <span class="tag">Bootstrap</span>
+            </div>
+
+            <div class="carte-projet">
+                <h3>To-Do List</h3>
+                <p>Application pour faire une liste de tâches. Mon premier vrai projet en JavaScript avec des  tuto a l'appui!</p>
+                <br>
+                <span class="tag">JavaScript</span>
+                <span class="tag">LocalStorage</span>
+            </div>
+
+            <div class="carte-projet">
+                <h3>blogue de discussion de binnance</h3>
+                <p>J'ai essayé de cree mon propre blogue mais j'ai du arreter la finnance sa peut rendre fou </p>
+                <br>
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+            </div>
+
+            <div class="carte-projet">
+                <h3>Jeu Pierre-Papier-Ciseaux</h3>
+                <p>Un petit jeu en JavaScript contre l'ordinateur. C'était l'idee d'un ami j'etais juste en appui!</p>
+                <br>
+                <span class="tag">JavaScript</span>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="contact">
+        <center>
+            <h2>Contactez-moi</h2>
+            <br>
+            <p style="font-size: 18px;">Vous pouvez me trouver sur :</p>
+            <br><br>
+            <div class="icone-social">
+            <a href=https://www.linkedin.com/login/fr" target="_blank">
+             <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAACXBIWXMAAAsTAAALEwEAmpwYAAABbElEQVR4nO2XyUoDQRCG/5teXKLiQfCdhOBjeHAJVeIh4M0NRZ8oCAoiKKnKYhBilDxD4gIjPYGIjDMZt0wn1Ad1munp+uieqm7AMIwxZF3nwHoClhZIX8H6BJZTcHUeI5J8HaxBJEjuULyZhdeQHn+ZfF9CD+A1LK1EAdZ7eA3rS/IKyDO8hvRxgMADvIZd9UnaQnII/6uQNGIEqv5XIcdGfQEkZ2H9D/uANEFyBC7nwueGMc5wYhPrxV+MK9SWwLIFllKvdEsXLG2wnIOUsSPLfgqsNSZAspuiYXbAuo9ic9IfAbqeAelVqne533cusXm76ImAXnwvef0Y51Yuc4HfBOneiAtIJ92P7asAh0HZC7iSSZJHoTYVxnZlJfYGGAkpZSvgkneHxcjYcm7gMb4n0M5YQPLx81ZWU3zjLVsBt2XiKDamfzz30AT+a+5PmICaAEyATSAwATYBNQGYgJpAYAI8bAHDMDBKvAP3nlj7SLM+nAAAAABJRU5ErkJggg==" alt="linkedin-2">
+        <br><br><br></a>
+        </div>
+    </div>
+   
+<section id="contact">
+  <h2>Contactez-moi</h2>
+  <p>Une question, une collaboration ou une opportunité ? Écrivez-moi directement :</p>
+
+  <form id="contact-form" onsubmit="envoyerEmail(event)">
+    <label>Nom :</label>
+    <input type="text" name="name" required>
+
+    <label>Email :</label>
+    <input type="email" name="email" required>
+
+    <label>Objet :</label>
+    <input type="text" name="obj">
+
+    <label>Message :</label>
+    <textarea name="message" required rows="5"></textarea>
+
+    <button type="submit">Envoyer</button>
+  </form>
+</section>
+
+
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script>
+  (function(){
+    emailjs.init("XVUrSYccs9fljMfQ2");
+  })();
+
+  function envoyerEmail(e) {
+    e.preventDefault();
+
+    emailjs.sendForm('service_cr1xmaq','template_mv8np8h', e.target)
+      .then(() => {
+        alert("✅ Message envoyé avec succès !");
+        e.target.reset();
+      }, (error) => {
+        alert("❌ Erreur lors de l'envoi : " + error.text);
+      });
+  }
+</script>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
